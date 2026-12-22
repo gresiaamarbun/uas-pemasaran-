@@ -1,0 +1,17 @@
+KPI,Tahap funnel,Rumus,Pembilang,Penyebut,Satuan,Periode,Sumber data (konseptual),Batas interpretasi,Ambang pemicu (ASM)
+CTR pesan program,Awareness→Interest,Klik ÷ tayangan × 100%,Klik unik pada pesan,Tayangan pesan,%,Mingguan,Log kampanye (konseptual),Klik tinggi ≠ pembelian,Turun >20% dari baseline 2 minggu berturut
+Konversi aktivasi program,Evaluation→Action,Pengguna mengaktifkan program ÷ pengguna yang menerima pesan × 100%,Aktivasi unik,Penerima pesan terdefinisi (kohort sasaran),%,"Bulanan, per kohort",Log aplikasi,Denominator harus kohort terdefinisi,< batas skenario Rendah
+Repeat rate 30 hari,Action→Retention,Pengguna dengan ≥2 pesanan dalam 30 hari ÷ pengguna dengan ≥1 pesanan di kohort,Pengguna ≥2 pesanan,Pengguna ≥1 pesanan,%,Per kohort bulanan,Log transaksi,"Sensitif musim (gajian, libur)",Turun >3 poin vs kohort sebelumnya
+Retensi 90 hari,Retention,Pengguna aktif di hari 61–90 ÷ pengguna kohort awal,Aktif hari 61–90,Kohort awal,%,Per kohort,Log transaksi,Definisi 'aktif' harus ≥1 pesanan,Turun di bawah baseline kohort
+Churn bulanan,Retention,Pengguna aktif bulan t−1 yang tidak aktif bulan t ÷ pengguna aktif bulan t−1,Pengguna hilang,Aktif bulan t−1,%/bulan,Bulanan,Log transaksi,Bukan churn kontrak; definisi tidak aktif perlu dinyatakan,">1,5× asumsi Dasar"
+Frekuensi pesanan,Retention,Total pesanan ÷ pengguna aktif,Pesanan,Pengguna aktif,pesanan/pengguna/bln,Bulanan,Log transaksi,Rata-rata menyembunyikan sebaran,—
+Rasio biaya promo,Ekonomi,Biaya promo & insentif ÷ pendapatan platform,Biaya promo,Pendapatan platform,%,Bulanan,Keuangan (konseptual),Nominal vs riil tidak dicampur,>80% = peringatan
+Kontribusi per pesanan,Ekonomi,Pendapatan platform − promo − biaya variabel,Pendapatan − biaya,1 pesanan,Rp,Bulanan,Keuangan (konseptual),Mengabaikan biaya tetap,<0 = pemicu tinjau insentif
+CAC proksi,Ekonomi,Total biaya migrasi ÷ pengguna termigrasi,Biaya migrasi,Pengguna termigrasi,Rp/pengguna,Per kampanye,Keuangan (konseptual),Atribusi tidak sempurna,CLV/CAC < 3×
+CLV,Ekonomi,Kontribusi bulanan ÷ (churn + diskonto),Kontribusi bulanan/pengguna,Churn + diskonto,Rp,Per segmen/kohort,Model (lihat Ekonomi_CLV),Model sederhana; parameter konstan,—
+Demand-to-capacity,Operasi,Pesanan diproyeksikan ÷ kapasitas efektif,Pesanan proyeksi,Kapasitas efektif,%,Bulanan,Perencanaan operasi,Kapasitas efektif ≠ terpasang,>90% waspada; >100% kritis
+Tingkat keberhasilan pesanan,Operasi,Pesanan selesai ÷ pesanan dibuat × 100%,Pesanan selesai,Pesanan dibuat,%,Harian,Log sistem,Perlu definisi pembatalan oleh pelanggan vs sistem,<target internal (ditetapkan setelah baseline)
+Ketepatan waktu (OTD),Operasi,Pesanan tiba ≤ estimasi ÷ pesanan selesai × 100%,Tiba tepat waktu,Pesanan selesai,%,Harian,Log pengantaran,Estimasi bisa bias,Turun >5 poin dari baseline
+Tiket per 1.000 pesanan,Operasi,Tiket ÷ pesanan × 1.000,Tiket,Pesanan,tiket/1.000,Mingguan,Sistem bantuan,Kategori tiket berbeda beban,">1,3× asumsi Dasar"
+Waktu respons pertama,Operasi,Median menit dari tiket dibuat hingga respons pertama,Total menit (median),Tiket,menit,Harian,Sistem bantuan,"Gunakan median, bukan rata-rata",Melampaui target layanan
+Transaksi pembayaran gagal,Operasi,Pembayaran gagal ÷ percobaan pembayaran × 100%,Pembayaran gagal,Percobaan pembayaran,%,Harian,Log pembayaran,Gagal pengguna vs gagal sistem dibedakan,"Naik >0,5 poin"

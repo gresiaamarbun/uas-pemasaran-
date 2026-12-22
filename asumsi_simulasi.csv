@@ -1,0 +1,22 @@
+Parameter,Satuan,Pesimis,Dasar,Optimis,Status,Dasar penentuan / rentang
+Nilai pesanan rata-rata (AOV),Rp/pesanan,50000,60000,70000,ASM,Tidak ada data publik yang diverifikasi; rentang ilustratif. Validasi dengan laporan industri/regulator.
+Pendapatan platform dari pesanan (komisi+biaya layanan),% AOV,0.15,0.18,0.21,ASM,"Konteks: pengemudi menyebut potongan makanan 'hampir 20%' (Katadata, 19 Agu 2026) – klaim satu narasumber, bukan data. Dipakai sebagai kisaran."
+Biaya promo per pesanan – pemburu promo,Rp/pesanan,10000,8000,6000,ASM,Ilustratif; promo ditanggung platform.
+Biaya insentif per pesanan – program loyal non-diskon,Rp/pesanan,4500,3500,2500,ASM,Poin/streak/benefit tingkat; lebih rendah dari diskon langsung (hipotesis).
+"Biaya layanan variabel per pesanan (pembayaran, CS, server)",Rp/pesanan,3500,3000,2500,ASM,Ilustratif.
+Pesanan per bulan – pemburu promo,pesanan/bln,1.5,2,2.5,ASM,Ilustratif.
+Pesanan per bulan – pelanggan loyal,pesanan/bln,3,3.5,4,ASM,Hipotesis: frekuensi naik bila nilai non-harga dirasakan.
+Churn bulanan – pemburu promo,% /bln,0.18,0.15,0.12,ASM,Hipotesis: churn lebih tinggi saat promo ditarik.
+Churn bulanan – pelanggan loyal,% /bln,0.11,0.08,0.06,ASM,Hipotesis; perlu validasi kohort.
+Tingkat diskonto bulanan,% /bln,0.01,0.01,0.01,ASM,Penyederhanaan CLV = kontribusi bulanan / (churn + diskonto).
+Biaya migrasi/aktivasi program per pengguna (CAC proksi),Rp/pengguna,35000,25000,20000,ASM,Biaya komunikasi + insentif awal.
+Ukuran kohort pemburu promo (hipotetis 'Platform A'),pengguna aktif/bln,500000,500000,500000,ASM,Hanya untuk skala simulasi; bukan data perusahaan.
+Konversi migrasi pemburu → loyal,% kohort,0.05,0.1,0.15,ASM,Skenario Rendah/Dasar/Tinggi.
+Pertumbuhan permintaan 12 bulan,% ,0.08,0.14,0.18,ASM,"Batas atas = pertumbuhan GMV Indonesia 2024–2025 (±18%, OBS); batas bawah = asumsi."
+Kapasitas efektif pemrosesan pesanan,pesanan/bln,1300000,1300000,1300000,ASM,Kapasitas konseptual; bukan kapasitas terpasang perusahaan.
+Tiket bantuan per pesanan,tiket/pesanan,0.03,0.03,0.03,ASM,Ilustratif.
+Produktivitas agen (tiket selesai per bulan),tiket/agen/bln,1560,1560,1560,ASM,60 tiket/hari × 26 hari.
+Porsi pesanan harian pada jam tersibuk,% harian,0.08,0.08,0.08,ASM,Ilustratif.
+Permintaan sistem (API request) per pesanan,req/pesanan,60,60,60,ASM,Termasuk jelajah menu; ilustratif.
+Faktor lonjakan saat promo/jam makan,× rata-rata,3,3,3,ASM,Ilustratif.
+Kapasitas sistem berkelanjutan,req/detik,200,200,200,ASM,Konseptual; belum diuji.
