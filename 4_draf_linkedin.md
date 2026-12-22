@@ -1,4 +1,4 @@
-# Draf LinkedIn (SIMPAN SEBAGAI DRAF; jangan publikasikan sebelum disetujui dosen)
+# Draf LinkedIn 
 
 🍜 Dari pemburu promo ke pelanggan loyal: apa yang bisa dipelajari dari layanan pesan-antar makanan digital?
 
@@ -14,8 +14,7 @@ Beberapa hal yang saya pelajari:
 
 Keputusan akhir saya: lanjutkan dengan batasan, validasi dulu dengan data kohort nyata sebelum skala besar.
 
-Paket lengkap (laporan, workbook, repository, memo kendali): [tautan portofolio]
+Paket lengkap (laporan, workbook, repository, memo kendali):
 
-Catatan: analisis di level industri, tanpa menilai perusahaan tertentu. Ini karya mahasiswa dan bukan posisi resmi institusi.
 
 #pemasaran #manajemenrekayasa #retensipelanggan #layananpesanantar #analitik
