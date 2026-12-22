@@ -2,8 +2,7 @@
 **Strategi retensi layanan pesan-antar makanan digital pada konsumen muda di Indonesia, 2024–2026**
 
 Proyek UAS 21S2103 Pengantar Pemasaran — S-1 Manajemen Rekayasa, TA 2026/2027.
-Karya mahasiswa (**[Gresia Marbun] — [21S25026] — [12 MR 1]**); bukan posisi resmi institusi.
-
+Karya mahasiswa (**[Gresia Marbun] — [21S25026] — [12 MR 1]**); 
 ## Tujuan dan jalur
 Menilai apakah program retensi berbasis nilai (bukan hanya diskon) layak secara pemasaran, ekonomi, dan operasi.
 **Jalur utama: A – jasa digital.** Analisis level industri, hanya data sekunder, tanpa menilai perusahaan tertentu.
